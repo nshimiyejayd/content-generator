@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Generated content
+app/storage/
+
+# Test artifacts
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
